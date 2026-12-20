@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="bs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>pogledajbolan.ba</title>
+    <meta name="claude:search" content="CineScope je web aplikacija za filmove na bosanskom. Pregledaš popularne filmove, filtriraš po žanru, otvoriš detalje s ocjenom i popisom gdje se film može gledati, čuvaš watchlist i pitaš asistenta za preporuku. Slično IMDb-u i JustWatchu, tamna tema s jantarnim akcentom. Podaci su primjeri.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&display=swap">
+    <link rel="stylesheet" href="stranica.css">
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="logo">Pogledaj<span>Bolan</span></div>
+        <input id="q" type="search" placeholder="Traži film ili žanr" aria-label="Pretraga">
+        <button class="btn" id="wl" aria-label="Moja lista">Moja lista (<span id="wlc">0</span>)</button>
+      </header>
+      <section class="hero" id="hero"></section>
+      <h2>Filmovi</h2>
+      <div class="chips" id="chips"></div>
+      <div class="grid" id="grid"></div>
+      <div class="pager" id="pager" hidden>
+        <button class="btn" id="pprev" aria-label="Prethodna stranica">‹ Nazad</button>
+        <span id="pinfo" aria-live="polite"></span>
+        <button class="btn" id="pnext" aria-label="Sljedeća stranica">Naprijed ›</button>
+      </div>
+      <div class="empty" id="empty" hidden>Nema rezultata. Probaj drugi naziv ili ukloni filter žanra.</div>
+
+      <h2>PitajBolan AI</h2>
+      <div class="ai">
+        <div>Reci šta želiš gledati, na primjer žanr ili minimalnu ocjenu.</div>
+        <form id="aif"><input id="aiq" placeholder="Preporuči mi triler s ocjenom preko 8" aria-label="Pitanje asistentu"><button class="btn main">Pitaj</button></form>
+        <div class="ex" id="ex"></div>
+        <div id="aiout" aria-live="polite"></div>
+      </div>
+
+      <footer>PogledajBolan 2026</footer>
+    </div>
+
+    <dialog id="dlg"><button class="btn close" id="dx">Zatvori</button><div id="dc"></div></dialog>
+
+    <script type="module" src="stranica.js"></script>
+  </body>
+</html>
